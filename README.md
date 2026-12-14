@@ -8,9 +8,9 @@
 
 ## About the project
 
-**WINORDZ TWRP 3.7.1_12** is an unofficial custom recovery developed specifically for the **HOMTOM HT50** smartphone.
+**WINORDZ OrangeFox_R12** is an unofficial custom recovery developed specifically for the **HOMTOM HT50** smartphone.
 
-Based on the TWRP 3.7.1_12 recovery environment, this project provides a modern recovery solution adapted to the MediaTek MT6737M platform.
+Based on the Orangefox_r12 recovery environment, this project provides a modern recovery solution adapted to the MediaTek MT6737M platform.
 
 The project is developed with Android 11.0 recovery sources and device-specific configurations.
 
@@ -25,11 +25,11 @@ The project is developed with Android 11.0 recovery sources and device-specific 
 | Hardware architecture | ARM64 |
 | Recovery environment | ARM32 |
 | Android recovery base | Android 11.0 |
-| Recovery version | WINORDZ TWRP 3.7.1_12 |
+| Recovery version | WINORDZ ORANGEFOX_R12 |
 
 ## Features
 
-- TWRP 3.7.1_12 custom recovery.
+- ORANGEFOX_R12 custom recovery.
 - Touchscreen interface.
 - ZIP package installation.
 - Partition backup and restoration.
@@ -47,11 +47,11 @@ The goal of WINORDZ is to provide the HOMTOM HT50 community with a modern custom
 
 <badge color="success">Official release available</badge>
 
-**WINORDZ TWRP 3.7.1_12 – HOMTOM HT50**
+**WINORDZ ORANGEFOX_R12 – HOMTOM HT50**
 
 Download the recovery from the official GitHub Releases page:
 
-https://github.com/evoreve88200-lang/TWRP_HT50_3.7.1_12/releases/tag/TWRP_HT50_Homtom
+https://sourceforge.net/projects/xebian32/files/ORANGEFOX_Homtom_HT50_EQUESTRE/
 
 ## Installation
 
@@ -74,7 +74,7 @@ Use at your own risk.
 
 ## Credits
 
-- Team Win – TWRP.
+- Team Win – ORANGEFOX.
 - Android Open Source Project.
 - MediaTek development community.
 - HOMTOM HT50 community.
@@ -91,4 +91,4 @@ Custom Recoveries | Android ROMs | MediaTek Development
 
 ⭐ If y### SEO Keywords – WINORDZ TWRP HT50
 
-HOMTOM HT50, TWRP 3.7.1_12, WINORDZ TWRP, Custom Recovery, Android Recovery, Team Win Recovery Project, MediaTek MT6737M, MT6735, HOMTOM Custom Recovery, TWRP HT50, Android 7.0 Recovery, Recovery Development.ou appreciate this project, please consider starring the repository!
+HOMTOM HT50,  ORANGEFOX_R12,TWRP 3.7.1_12, WINORDZ TWRP, Custom Recovery, Android Recovery, Team Win Recovery Project, MediaTek MT6737M, MT6735, HOMTOM Custom Recovery, TWRP HT50, Android 7.0 Recovery, Recovery Development.ou appreciate this project, please consider starring the repository!
