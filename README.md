@@ -1,6 +1,6 @@
-# WINORDZ TWRP 3.7.1_12 – HOMTOM HT50
+# WINORDZ ORANGEFOX_R12 – HOMTOM HT50
 
-![TWRP](https://img.shields.io/badge/Recovery-TWRP_3.7.1_12-blue)
+![TWRP](https://img.shields.io/badge/Recovery-ORANGEFOX_R12-blue)
 ![Device](https://img.shields.io/badge/Device-HOMTOM_HT50-orange)
 ![Platform](https://img.shields.io/badge/Platform-MediaTek_MT6737M-green)
 ![Android](https://img.shields.io/badge/Android-11.0-blue)
